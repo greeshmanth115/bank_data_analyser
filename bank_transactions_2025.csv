@@ -1,0 +1,125 @@
+date,transaction_id,type,category,description,amount,payment_method,account
+2025-01-02,TXN001,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-01-04,TXN002,Expense,Travel,Fuel,796,Credit Card,Savings
+2025-01-04,TXN003,Expense,Shopping,Electronics,3694,Cash,Savings
+2025-01-05,TXN004,Expense,Bills,Electricity Bill,800,Bank Transfer,Savings
+2025-01-10,TXN005,Expense,Food,Groceries,779,Debit Card,Savings
+2025-01-15,TXN006,Expense,Food,Groceries,515,Bank Transfer,Current
+2025-01-17,TXN007,Expense,Shopping,Clothes,4711,Debit Card,Current
+2025-01-17,TXN008,Expense,Food,Lunch,597,Debit Card,Savings
+2025-01-20,TXN009,Expense,Food,Coffee,857,Credit Card,Current
+2025-01-22,TXN010,Expense,Shopping,Electronics,826,Credit Card,Savings
+2025-01-24,TXN011,Expense,Travel,Fuel,1351,UPI,Current
+2025-01-26,TXN012,Expense,Shopping,Online Shopping,3181,Debit Card,Current
+2025-01-26,TXN013,Expense,Entertainment,Movie,1937,UPI,Current
+2025-01-27,TXN014,Expense,Food,Coffee,716,UPI,Savings
+2025-01-28,TXN015,Expense,Health,Health Checkup,703,UPI,Current
+2025-01-29,TXN016,Expense,Travel,Bus Ticket,1748,Credit Card,Current
+2025-01-30,TXN017,Expense,Entertainment,Movie,1943,Debit Card,Savings
+2025-02-02,TXN018,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-02-05,TXN019,Expense,Shopping,Electronics,4673,Cash,Current
+2025-02-06,TXN020,Expense,Health,Health Checkup,541,Debit Card,Savings
+2025-02-08,TXN021,Expense,Bills,Electricity Bill,707,Bank Transfer,Savings
+2025-02-11,TXN022,Expense,Bills,Electricity Bill,2709,UPI,Current
+2025-02-12,TXN023,Expense,Health,Pharmacy,855,Cash,Savings
+2025-02-16,TXN024,Expense,Food,Lunch,463,Debit Card,Current
+2025-02-17,TXN025,Expense,Travel,Cab,932,Cash,Current
+2025-03-02,TXN026,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-03-03,TXN027,Expense,Travel,Cab,231,Credit Card,Savings
+2025-03-10,TXN028,Expense,Bills,Internet Bill,2312,Bank Transfer,Current
+2025-03-13,TXN029,Expense,Bills,Mobile Bill,1640,Cash,Savings
+2025-03-13,TXN030,Expense,Health,Medicine,656,Bank Transfer,Current
+2025-03-18,TXN031,Income,Freelance,Freelance Payment,5000,Bank Transfer,Savings
+2025-03-21,TXN032,Expense,Travel,Train Ticket,545,UPI,Savings
+2025-03-25,TXN033,Expense,Shopping,Electronics,2216,Credit Card,Savings
+2025-04-02,TXN034,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-04-13,TXN035,Expense,Food,Dinner,638,Debit Card,Current
+2025-04-15,TXN036,Expense,Health,Health Checkup,1586,Debit Card,Current
+2025-04-20,TXN037,Expense,Bills,Electricity Bill,1174,Cash,Savings
+2025-04-21,TXN038,Expense,Shopping,Clothes,1259,Cash,Savings
+2025-04-24,TXN039,Expense,Travel,Fuel,816,Credit Card,Savings
+2025-04-25,TXN040,Expense,Food,Dinner,966,Credit Card,Current
+2025-04-25,TXN041,Expense,Health,Medicine,464,UPI,Savings
+2025-04-30,TXN042,Expense,Food,Coffee,719,Cash,Current
+2025-05-02,TXN043,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-05-04,TXN044,Expense,Entertainment,Movie,375,Cash,Savings
+2025-05-05,TXN045,Expense,Bills,Subscription,1279,UPI,Savings
+2025-05-07,TXN046,Expense,Health,Pharmacy,2435,Cash,Savings
+2025-05-07,TXN047,Expense,Health,Health Checkup,1376,Bank Transfer,Current
+2025-05-11,TXN048,Expense,Food,Coffee,153,Bank Transfer,Savings
+2025-05-16,TXN049,Expense,Entertainment,Streaming,1066,Debit Card,Savings
+2025-05-17,TXN050,Expense,Travel,Bus Ticket,883,UPI,Current
+2025-05-18,TXN051,Expense,Food,Dinner,794,Debit Card,Current
+2025-05-21,TXN052,Expense,Bills,Electricity Bill,1670,Debit Card,Current
+2025-06-02,TXN053,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-06-09,TXN054,Expense,Bills,Internet Bill,2294,Bank Transfer,Current
+2025-06-10,TXN055,Expense,Food,Lunch,1126,Bank Transfer,Savings
+2025-06-17,TXN056,Expense,Shopping,Online Shopping,2779,Cash,Current
+2025-06-17,TXN057,Expense,Bills,Internet Bill,2770,Debit Card,Savings
+2025-06-18,TXN058,Income,Freelance,Freelance Payment,7000,Bank Transfer,Savings
+2025-06-20,TXN059,Expense,Travel,Train Ticket,430,Cash,Current
+2025-06-21,TXN060,Expense,Shopping,Clothes,1633,Debit Card,Savings
+2025-06-23,TXN061,Expense,Food,Dinner,542,Debit Card,Current
+2025-06-25,TXN062,Expense,Travel,Train Ticket,1135,Cash,Current
+2025-07-02,TXN063,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-07-03,TXN064,Expense,Shopping,Electronics,855,Cash,Savings
+2025-07-06,TXN065,Expense,Bills,Electricity Bill,1852,Bank Transfer,Current
+2025-07-09,TXN066,Expense,Shopping,Shoes,4089,Bank Transfer,Current
+2025-07-09,TXN067,Expense,Entertainment,Streaming,503,Cash,Savings
+2025-07-13,TXN068,Expense,Food,Groceries,890,Bank Transfer,Savings
+2025-07-16,TXN069,Expense,Health,Medicine,1176,UPI,Current
+2025-07-19,TXN070,Expense,Shopping,Online Shopping,2836,Cash,Current
+2025-07-19,TXN071,Expense,Shopping,Online Shopping,1852,Cash,Savings
+2025-07-22,TXN072,Expense,Travel,Train Ticket,1036,Credit Card,Savings
+2025-07-22,TXN073,Expense,Health,Pharmacy,885,Credit Card,Savings
+2025-07-24,TXN074,Expense,Travel,Cab,1443,UPI,Savings
+2025-07-27,TXN075,Expense,Entertainment,Movie,822,Credit Card,Savings
+2025-07-28,TXN076,Expense,Shopping,Online Shopping,3906,UPI,Savings
+2025-07-31,TXN077,Expense,Food,Dinner,830,Cash,Savings
+2025-08-01,TXN078,Expense,Health,Health Checkup,1096,Cash,Current
+2025-08-02,TXN079,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-08-04,TXN080,Expense,Bills,Electricity Bill,2858,Cash,Current
+2025-08-04,TXN081,Expense,Health,Pharmacy,1012,Bank Transfer,Current
+2025-08-06,TXN082,Expense,Travel,Cab,1746,Bank Transfer,Current
+2025-08-09,TXN083,Expense,Entertainment,Streaming,1540,Credit Card,Current
+2025-08-15,TXN084,Expense,Bills,Mobile Bill,2593,Cash,Savings
+2025-08-21,TXN085,Expense,Food,Groceries,1175,Debit Card,Savings
+2025-08-25,TXN086,Expense,Bills,Internet Bill,2781,Debit Card,Current
+2025-09-02,TXN087,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-09-07,TXN088,Expense,Travel,Train Ticket,992,Cash,Savings
+2025-09-17,TXN089,Expense,Shopping,Shoes,3359,UPI,Savings
+2025-09-18,TXN090,Income,Freelance,Freelance Payment,4500,Bank Transfer,Savings
+2025-09-28,TXN091,Expense,Shopping,Clothes,1438,Bank Transfer,Current
+2025-09-30,TXN092,Expense,Travel,Cab,1451,Cash,Savings
+2025-10-02,TXN093,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-10-04,TXN094,Expense,Entertainment,Movie,1426,Credit Card,Current
+2025-10-08,TXN095,Expense,Bills,Mobile Bill,2444,Cash,Current
+2025-10-11,TXN096,Expense,Travel,Train Ticket,677,Bank Transfer,Savings
+2025-10-15,TXN097,Expense,Food,Lunch,304,Debit Card,Savings
+2025-10-15,TXN098,Expense,Travel,Fuel,551,Cash,Current
+2025-10-24,TXN099,Expense,Entertainment,Movie,1468,UPI,Current
+2025-10-26,TXN100,Expense,Bills,Internet Bill,1398,Debit Card,Current
+2025-10-29,TXN101,Expense,Entertainment,Movie,1405,Debit Card,Savings
+2025-11-01,TXN102,Expense,Food,Dinner,976,UPI,Savings
+2025-11-02,TXN103,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-11-02,TXN104,Expense,Food,Coffee,931,Bank Transfer,Current
+2025-11-07,TXN105,Expense,Entertainment,Movie,988,Bank Transfer,Savings
+2025-11-08,TXN106,Expense,Health,Medicine,2487,Debit Card,Savings
+2025-11-10,TXN107,Expense,Health,Health Checkup,332,Bank Transfer,Current
+2025-11-14,TXN108,Expense,Health,Medicine,1269,Debit Card,Savings
+2025-11-15,TXN109,Expense,Entertainment,Movie,1006,Bank Transfer,Savings
+2025-11-17,TXN110,Expense,Shopping,Shoes,1752,Credit Card,Savings
+2025-11-24,TXN111,Expense,Food,Lunch,713,Debit Card,Savings
+2025-11-25,TXN112,Expense,Shopping,Clothes,2904,Cash,Savings
+2025-12-02,TXN113,Income,Salary,Monthly Salary,30000,Bank Transfer,Savings
+2025-12-03,TXN114,Expense,Entertainment,Streaming,1270,Credit Card,Current
+2025-12-04,TXN115,Expense,Bills,Internet Bill,2234,Cash,Current
+2025-12-04,TXN116,Expense,Food,Groceries,836,UPI,Savings
+2025-12-06,TXN117,Expense,Food,Groceries,1188,Credit Card,Current
+2025-12-06,TXN118,Expense,Food,Dinner,691,UPI,Savings
+2025-12-09,TXN119,Expense,Bills,Mobile Bill,2708,Debit Card,Current
+2025-12-09,TXN120,Expense,Food,Dinner,1102,Credit Card,Current
+2025-12-11,TXN121,Expense,Shopping,Shoes,2131,Debit Card,Savings
+2025-12-16,TXN122,Expense,Travel,Bus Ticket,824,Bank Transfer,Current
+2025-12-18,TXN123,Income,Freelance,Freelance Payment,6000,Bank Transfer,Savings
+2025-12-27,TXN124,Expense,Food,Lunch,616,Credit Card,Savings
