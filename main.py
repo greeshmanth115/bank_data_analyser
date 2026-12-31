@@ -121,7 +121,7 @@ print()
 for month in monthly_expense.index:
     print(f"{months[month - 1]:15} : ₹{monthly_expense[month]}")
 
-print("\n================ Payment Type ================")
+print("\n================ Payment Type ================\n")
 upi_total.total()
 credit_total.total()
 debit_total.total()
